@@ -1,0 +1,29 @@
+# Next.js
+.next/
+out/
+build/
+.turbo/
+
+# Dependencies
+node_modules/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Local user uploads
+public/uploads/
+
+# Python environments and cache
+.venv/
+.venv-vision/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Kaggle data, downloaded datasets, trained model checkpoints, and local evaluation output
+/data/
+/models/
+/kaggle.json
+.kaggle/
